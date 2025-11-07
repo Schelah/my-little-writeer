@@ -1,0 +1,5 @@
+{
+  "name": "Kid's Coloring Book Generator",
+  "description": "Create a personalized, printable coloring book for a child. Just provide a theme and a name, and our AI will generate a custom cover and five unique coloring pages, all combined into a downloadable PDF.",
+  "requestFramePermissions": []
+}
